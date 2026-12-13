@@ -12,20 +12,27 @@
 
 <table>
 <tr>
-<td align="center" width="33%" valign="top">
+<td align="center" width="50%" valign="top">
 <a href="https://github.com/CheeseSolutions/CheeseGit"><img src="https://raw.githubusercontent.com/CheeseSolutions/CheeseGit/main/packaging/icon/icon.svg" width="96" alt=""></a>
 <h3><a href="https://github.com/CheeseSolutions/CheeseGit">CheeseGit</a></h3>
 A git client for everyday work: staging, history, branches, remotes and conflicts.
 </td>
-<td align="center" width="33%" valign="top">
+<td align="center" width="50%" valign="top">
 <a href="https://github.com/CheeseSolutions/CheeseCAD"><img src="https://raw.githubusercontent.com/CheeseSolutions/CheeseCAD/main/packaging/icon/icon.svg" width="96" alt=""></a>
 <h3><a href="https://github.com/CheeseSolutions/CheeseCAD">CheeseCAD</a></h3>
 Local-first parametric CAD for solid modelling and 3D printing, scriptable in C#.
 </td>
-<td align="center" width="33%" valign="top">
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
 <a href="https://github.com/CheeseSolutions/CheeseFM"><img src="https://raw.githubusercontent.com/CheeseSolutions/CheeseFM/main/src/CheeseFM.UI/Assets/icon.svg" width="96" alt=""></a>
 <h3><a href="https://github.com/CheeseSolutions/CheeseFM">CheeseFM</a></h3>
 A music player for the music you own, with a knowledge base about all of it.
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://github.com/CheeseSolutions/RiffRind"><img src="https://raw.githubusercontent.com/CheeseSolutions/RiffRind/main/packaging/icon/icon.svg" width="96" alt=""></a>
+<h3><a href="https://github.com/CheeseSolutions/RiffRind">RiffRind</a></h3>
+A guitar amp and effects rig, and a game that teaches you to play, for guitar, bass and keyboard.
 </td>
 </tr>
 </table>
@@ -33,7 +40,7 @@ A music player for the music you own, with a knowledge base about all of it.
 ## What they have in common
 
 - **Free software:** GPL-3.0-or-later, no accounts, no telemetry, your files stay on your machine.
-- **Native and fast:** .NET and Avalonia, compiled ahead of time; one look and feel on every platform.
+- **Native and fast:** .NET, compiled ahead of time; one look and feel on every platform.
 - **Easy to install, kept up to date:** installers that update themselves, plus Flatpak, apt and dnf repositories.
 
 ## Contributing
