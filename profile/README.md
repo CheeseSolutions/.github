@@ -35,6 +35,13 @@ A music player for the music you own, with a knowledge base about all of it.
 A guitar amp and effects rig, and a game that teaches you to play, for guitar, bass and keyboard.
 </td>
 </tr>
+<tr>
+<td align="center" colspan="2" valign="top">
+<a href="https://github.com/CheeseSolutions/CheeseBoard"><img src="https://raw.githubusercontent.com/CheeseSolutions/CheeseBoard/main/packaging/icon/icon.svg" width="96" alt=""></a>
+<h3><a href="https://github.com/CheeseSolutions/CheeseBoard">CheeseBoard</a></h3>
+Electronics CAD for hobbyists: schematic, perfboard to PCB layout, simulation and 3D.
+</td>
+</tr>
 </table>
 
 ## What they have in common
