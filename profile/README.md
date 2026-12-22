@@ -36,10 +36,15 @@ A guitar amp and effects rig, and a game that teaches you to play, for guitar, b
 </td>
 </tr>
 <tr>
-<td align="center" colspan="2" valign="top">
+<td align="center" width="50%" valign="top">
 <a href="https://github.com/CheeseSolutions/CheeseBoard"><img src="https://raw.githubusercontent.com/CheeseSolutions/CheeseBoard/main/packaging/icon/icon.svg" width="96" alt=""></a>
 <h3><a href="https://github.com/CheeseSolutions/CheeseBoard">CheeseBoard</a></h3>
 Electronics CAD for hobbyists: schematic, perfboard to PCB layout, simulation and 3D.
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://github.com/CheeseSolutions/CheeseCommander"><img src="https://raw.githubusercontent.com/CheeseSolutions/CheeseCommander/main/packaging/icon/icon.svg" width="96" alt=""></a>
+<h3><a href="https://github.com/CheeseSolutions/CheeseCommander">CheeseCommander</a></h3>
+A keyboard-first file manager with split panes and tabs, in the tradition of Total Commander.
 </td>
 </tr>
 </table>
